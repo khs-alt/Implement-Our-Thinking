@@ -1,0 +1,8 @@
+# eDo not upload environment variables.
+.env
+
+# Do not upload virtual environment.
+/venv
+
+# Do not upload cache files.
+/__pycache__
